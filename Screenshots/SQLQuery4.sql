@@ -1,0 +1,13 @@
+CREATE DATABASE TestDB;
+GO
+
+USE TestDB;
+GO
+
+CREATE TABLE Student (
+    ID INT PRIMARY KEY IDENTITY(1,1),
+    FullName VARCHAR(50)
+);
+GO
+
+SELECT * FROM Students;
